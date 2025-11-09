@@ -8,6 +8,7 @@ import { taskRouter } from './app/router/task.routes';
 import { categoryRouter } from './app/router/category.routes';
 import { labelRouter } from './app/router/label.routes';
 import { reminderRouter } from './app/router/reminder.routes';
+import { reposrRouter } from './app/router/report.routes';
 
 const app = express();
 const PORT = process.env.PORT || 8500;
@@ -22,6 +23,7 @@ app.use(taskRouter)
 app.use(categoryRouter)
 app.use(labelRouter)
 app.use(reminderRouter)
+app.use(reposrRouter)
 
 connectDb.then(() => {
     app.listen(process.env.PORT, () => console.log(`Server is listening on port http://localhost:${process.env.PORT}`))

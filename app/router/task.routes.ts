@@ -8,8 +8,8 @@ const taskRouter = express.Router();
 taskRouter.post("/add/task", protect, taskController.addTask);
 taskRouter.put("/edit/task/:id", protect, taskController.editTask);
 taskRouter.delete("/delete/task/:id", protect, taskController.deleteTask);
-taskRouter.put("/complete/task/:id", protect, taskController.markCompleted);
+taskRouter.get("/complete/task/:id", protect, taskController.markCompleted);
 taskRouter.get("/list/task", protect, taskController.listTasks);
-taskRouter.put("/reorder/task", protect, taskController.reorderTasks);
+taskRouter.get("/reorder/task", protect, taskController.reorderTasks);
 
 export { taskRouter };
